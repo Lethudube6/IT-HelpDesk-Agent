@@ -1,0 +1,13 @@
+IT-HelpDesk-Agent/
+│
+├── README.md
+├── screenshots/
+│   ├── agent-overview.png
+│   ├── solution-file.png
+│   ├── adaptive-card.png
+│   ├── agent-flow.png
+│   └── agent-chat-demo.png
+├── solution/
+│   └── ITHelpDeskAgent.zip
+└── assets/
+    └── recruit-badge.png
